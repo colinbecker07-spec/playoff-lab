@@ -72,21 +72,21 @@ seahawks 60.3
 
 # ---------- Week 14 ----------
 WEEK 14
-patriots 24.7
-ravens 34.8
-panthers 59.3
-browns 57.3
-lions 86
-dolphins 14.5
-jets 29.3
-eagles 40.8
+patriots 25.2
+ravens 34.9
+panthers 58.8
+browns 57.1
+lions 86.2
+dolphins 14.7
+jets 31
+eagles 45.3
 commanders 36
-raiders 34.3
-bengals 47.5
-seahawks 76.8
-49ers 60.3
+raiders 35
+bengals 48.3
+seahawks 77
+49ers 59.9
 packers 37.5
-jaguars 77.3
+jaguars 66.1
 # finals (add lines like  packers 24, rams 17  here)
 
 # ---------- Week 15 ----------
