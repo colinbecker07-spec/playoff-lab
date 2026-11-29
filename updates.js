@@ -54,20 +54,20 @@ ravens 23, texans 26
 
 # ---------- Week 13 ----------
 WEEK 13
-rams 54.3
+rams 54.7
 falcons 20.0
 bears 47.4
-browns 20.1
-saints 35.4
-giants 17.4
-titans 36.8
-buccaneers 69.6
-cardinals 52.5
-broncos 91.7
-vikings 69.2
+browns 20.0
+saints 35.3
+giants 17.7
+titans 36.3
+buccaneers 73.3
+cardinals 33.2
+broncos 91.0
+vikings 69.3
 patriots 14.7
-steelers 37
-seahawks 59.5
+steelers 50.4
+seahawks 60.3
 # finals (add lines like  packers 24, rams 17  here)
 
 # ---------- Week 14 ----------
