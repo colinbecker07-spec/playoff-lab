@@ -99,7 +99,7 @@ packers 81.5
 texans 45.7
 giants 62.8
 titans 41.3
-steelers 62.4
+steelers 74.6
 buccaneers 71.3
 commanders 68.2
 cardinals 48.5
@@ -126,7 +126,7 @@ lions 76.3
 falcons 27.1
 colts 26.2
 vikings 69.2
-steelers 56.1
+steelers 69.1
 # finals (add lines like  packers 24, rams 17  here)
 
 # ---------- Week 17 ----------
@@ -140,7 +140,7 @@ jaguars 77.9
 dolphins 13.5
 patriots 30.1
 jets 28.4
-titans 34.7
+titans 23.4
 chargers 22.6
 buccaneers 36.6
 cardinals 60.2
@@ -165,7 +165,7 @@ saints 35.8
 patriots 63.3
 giants 66.9
 rams 62
-ravens 44.9
+ravens 32.8
 commanders 38
 # finals (add lines like  packers 24, rams 17  here)
 `;
