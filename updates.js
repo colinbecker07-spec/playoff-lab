@@ -45,6 +45,12 @@ bears 39, lions 35
 eagles 39, cowboys 38
 chiefs 10, bills 13
 broncos 5, steelers 27
+saints 9, bengals 19
+giants 34, colts 30
+jets 23, dolphins 12
+falcons 14, vikings 28
+titans 20, jaguars 37
+ravens 23, texans 26
 
 # ---------- Week 13 ----------
 WEEK 13
