@@ -51,6 +51,8 @@ jets 23, dolphins 12
 falcons 14, vikings 28
 titans 20, jaguars 37
 ravens 23, texans 26
+patriots 35, chargers 10
+commanders 27, cardinals 17
 
 # ---------- Week 13 ----------
 WEEK 13
