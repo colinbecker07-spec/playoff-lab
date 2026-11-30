@@ -53,6 +53,7 @@ titans 20, jaguars 37
 ravens 23, texans 26
 patriots 35, chargers 10
 commanders 27, cardinals 17
+seahawks 17, 49ers 20
 
 # ---------- Week 13 ----------
 WEEK 13
