@@ -59,20 +59,20 @@ panthers 38, buccaneers 20
 
 # ---------- Week 13 ----------
 WEEK 13
-rams 54.7
-falcons 20.0
-bears 47.4
-browns 20.0
-saints 35.3
-giants 17.7
-titans 36.3
-buccaneers 73.3
-cardinals 33.2
-broncos 91.0
-vikings 69.3
-patriots 14.7
-steelers 50.4
-seahawks 60.3
+rams 53.7
+falcons 19.2
+bears 47
+browns 12.8
+saints 35.6
+giants 25.4
+titans 36.6
+buccaneers 75.5
+cardinals 36.6
+broncos 93.3
+vikings 68
+patriots 17.3
+steelers 52.3
+seahawks 58.3
 # finals (add lines like  packers 24, rams 17  here)
 
 # ---------- Week 14 ----------
