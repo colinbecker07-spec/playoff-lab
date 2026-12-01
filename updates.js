@@ -55,6 +55,7 @@ patriots 35, chargers 10
 commanders 27, cardinals 17
 seahawks 17, 49ers 20
 raiders 16, browns 13
+panthers 38, buccaneers 20
 
 # ---------- Week 13 ----------
 WEEK 13
