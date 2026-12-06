@@ -81,6 +81,7 @@ chargers 12, buccaneers 20
 lions 20, falcons 12
 jaguars 9, bears 27
 packers 33, saints 20
+bengals 10, browns 27
 
 # ---------- Week 14 ----------
 WEEK 14
