@@ -77,6 +77,7 @@ seahawks 58.3
 chiefs 17, rams 10
 commanders 20, titans 27
 chargers 12, buccaneers 20
+49ers 33, giants 23
 
 # ---------- Week 14 ----------
 WEEK 14
