@@ -79,6 +79,8 @@ commanders 20, titans 27
 chargers 12, buccaneers 20
 49ers 33, giants 23
 lions 20, falcons 12
+jaguars 9, bears 27
+packers 33, saints 20
 
 # ---------- Week 14 ----------
 WEEK 14
