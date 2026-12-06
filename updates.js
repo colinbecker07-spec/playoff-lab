@@ -76,6 +76,7 @@ seahawks 58.3
 # finals (add lines like  packers 24, rams 17  here)
 chiefs 17, rams 10
 commanders 20, titans 27
+chargers 12, buccaneers 20
 
 # ---------- Week 14 ----------
 WEEK 14
