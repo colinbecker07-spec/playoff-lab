@@ -56,6 +56,10 @@ commanders 27, cardinals 17
 seahawks 17, 49ers 20
 raiders 16, browns 13
 panthers 38, buccaneers 20
+eagles 38, cardinals 39
+dolphins 10, broncos 41
+panthers 17, vikings 30
+bills 24, patriots 26
 
 # ---------- Week 13 ----------
 WEEK 13
