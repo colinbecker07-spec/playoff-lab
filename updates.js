@@ -112,7 +112,7 @@ chargers 17.3
 eagles 19.2
 bills 62.9
 panthers 29.8
-packers 81.5
+packers 86.5
 texans 45.7
 giants 62.8
 titans 41.3
