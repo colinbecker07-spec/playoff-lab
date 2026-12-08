@@ -87,6 +87,7 @@ dolphins 10, broncos 41
 panthers 17, vikings 30
 bills 24, patriots 26
 texans 10, steelers 13
+cowboys 10, seahawks 36
 
 # ---------- Week 14 ----------
 WEEK 14
