@@ -113,6 +113,8 @@ titans 24, lions 31
 falcons 13, browns 27
 chiefs 20, bengals 30
 texans 19, commanders 22
+saints 35, panthers 52
+bears 29, dolphins 23
 
 # ---------- Week 15 ----------
 WEEK 15
