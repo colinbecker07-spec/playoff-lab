@@ -115,6 +115,8 @@ chiefs 20, bengals 30
 texans 19, commanders 22
 saints 35, panthers 52
 bears 29, dolphins 23
+broncos 24, jets 22
+buccaneers 33, ravens 32
 
 # ---------- Week 15 ----------
 WEEK 15
