@@ -111,6 +111,8 @@ vikings 10, patriots 9
 colts 27, eagles 0
 titans 24, lions 31
 falcons 13, browns 27
+chiefs 20, bengals 30
+texans 19, commanders 22
 
 # ---------- Week 15 ----------
 WEEK 15
