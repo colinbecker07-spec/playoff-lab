@@ -107,6 +107,7 @@ seahawks 75.1
 packers 37.5
 jaguars 65.8
 # finals (add lines like  packers 24, rams 17  here)
+vikings 10, patriots 9
 
 # ---------- Week 15 ----------
 WEEK 15
