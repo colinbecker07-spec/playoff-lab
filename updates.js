@@ -109,6 +109,8 @@ jaguars 65.8
 # finals (add lines like  packers 24, rams 17  here)
 vikings 10, patriots 9
 colts 27, eagles 0
+titans 24, lions 31
+falcons 13, browns 27
 
 # ---------- Week 15 ----------
 WEEK 15
