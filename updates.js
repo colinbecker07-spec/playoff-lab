@@ -120,6 +120,7 @@ buccaneers 33, ravens 32
 chargers 41, raiders 18
 rams 12, 49ers 27
 giants 10, seahawks 38
+bills 40, packers 37
 
 # ---------- Week 15 ----------
 WEEK 15
