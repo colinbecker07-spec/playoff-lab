@@ -117,6 +117,9 @@ saints 35, panthers 52
 bears 29, dolphins 23
 broncos 24, jets 22
 buccaneers 33, ravens 32
+chargers 41, raiders 18
+rams 12, 49ers 27
+giants 10, seahawks 38
 
 # ---------- Week 15 ----------
 WEEK 15
