@@ -121,6 +121,7 @@ chargers 41, raiders 18
 rams 12, 49ers 27
 giants 10, seahawks 38
 bills 40, packers 37
+steelers 9, jaguars 27
 
 # ---------- Week 15 ----------
 WEEK 15
