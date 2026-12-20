@@ -146,6 +146,8 @@ chiefs 89.3
 seahawks 25, eagles 17
 bears 28, bills 34
 dolphins 7, packers 28
+browns 13, giants 21
+falcons 22, commanders 21
 
 # ---------- Week 16 ----------
 WEEK 16
