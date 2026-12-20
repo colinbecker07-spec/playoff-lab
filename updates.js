@@ -149,6 +149,7 @@ dolphins 7, packers 28
 browns 13, giants 21
 falcons 22, commanders 21
 colts 14, titans 20
+bengals 20, panthers 45
 
 # ---------- Week 16 ----------
 WEEK 16
