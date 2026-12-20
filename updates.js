@@ -150,6 +150,7 @@ browns 13, giants 21
 falcons 22, commanders 21
 colts 14, titans 20
 bengals 20, panthers 45
+jaguars 16, texans 10
 
 # ---------- Week 16 ----------
 WEEK 16
