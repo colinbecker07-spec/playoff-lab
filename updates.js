@@ -142,6 +142,9 @@ rams 67.7
 vikings 49
 chiefs 89.3
 # finals (add lines like  packers 24, rams 17  here)
+49ers 31, chargers 21
+seahawks 25, eagles 17
+bears 28, bills 34
 
 # ---------- Week 16 ----------
 WEEK 16
