@@ -151,6 +151,7 @@ falcons 22, commanders 21
 colts 14, titans 20
 bengals 20, panthers 45
 jaguars 16, texans 10
+saints 32, buccaneers 20
 
 # ---------- Week 16 ----------
 WEEK 16
