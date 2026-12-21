@@ -153,6 +153,10 @@ bengals 20, panthers 45
 jaguars 16, texans 10
 saints 32, buccaneers 20
 ravens 13, steelers 13
+jets 35, cardinals 14
+broncos 31, raiders 30
+cowboys 23, rams 30
+lions 27, vikings 24
 
 # ---------- Week 16 ----------
 WEEK 16
