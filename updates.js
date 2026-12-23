@@ -157,6 +157,7 @@ jets 35, cardinals 14
 broncos 31, raiders 30
 cowboys 23, rams 30
 lions 27, vikings 24
+patriots 23, chiefs 20
 
 # ---------- Week 16 ----------
 WEEK 16
