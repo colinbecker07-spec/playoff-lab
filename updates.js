@@ -187,22 +187,22 @@ commanders 17, vikings 10
 
 # ---------- Week 17 ----------
 WEEK 17
-bengals 81
-falcons 44.6
-panthers 31.6
-browns 47
-cowboys 71.7
-jaguars 77.9
-dolphins 13.5
-patriots 30.1
-jets 28.4
-titans 23.4
-chargers 22.6
-buccaneers 36.6
-cardinals 60.2
-bears 55.2
-49ers 92
-packers 48.4
+bengals 76.8
+falcons 43.6
+panthers 34.8
+browns 51.7
+cowboys 66.3
+jaguars 81.4
+dolphins 13.2
+patriots 41.8
+jets 35.3
+titans 54.8
+chargers 23.4
+buccaneers 36.7
+cardinals 41.2
+bears 57.2
+49ers 95.9
+packers 58.2
 # finals (add lines like  packers 24, rams 17  here)
 
 # ---------- Week 18 ----------
