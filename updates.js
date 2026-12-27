@@ -189,6 +189,7 @@ buccaneers 26, falcons 9
 cardinals 16, saints 41
 chargers 22, dolphins 20
 panthers 16, steelers 6
+browns 20, ravens 23
 
 # ---------- Week 17 ----------
 WEEK 17
