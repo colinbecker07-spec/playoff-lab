@@ -176,7 +176,7 @@ lions 76.3
 falcons 27.1
 colts 26.2
 vikings 69.2
-steelers 69.1
+steelers 33.6
 # finals (add lines like  packers 24, rams 17  here)
 texans 17, eagles 13
 packers 19, bears 21
