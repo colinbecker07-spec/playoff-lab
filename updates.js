@@ -186,6 +186,8 @@ bengals 41, colts 23
 commanders 17, vikings 10
 patriots 0, jets 34
 buccaneers 26, falcons 9
+cardinals 16, saints 41
+chargers 22, dolphins 20
 
 # ---------- Week 17 ----------
 WEEK 17
