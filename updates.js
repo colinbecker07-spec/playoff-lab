@@ -181,6 +181,9 @@ steelers 69.1
 texans 17, eagles 13
 packers 19, bears 21
 bills 24, broncos 20
+rams 13, seahawks 20
+bengals 41, colts 23
+commanders 17, vikings 10
 
 # ---------- Week 17 ----------
 WEEK 17
