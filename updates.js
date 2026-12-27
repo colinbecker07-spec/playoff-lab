@@ -207,22 +207,22 @@ packers 58.2
 
 # ---------- Week 18 ----------
 WEEK 18
-bills 86.8
-panthers 70.2
-bengals 89.5
-colts 23
-cardinals 4.6
-broncos 74.1
-packers 44.6
-texans 82
-chiefs 93
-vikings 48.1
-saints 28.1
-patriots 75
-giants 61.9
-rams 62.1
-ravens 33.2
-commanders 39.1
+bills 86.2
+panthers 80
+bengals 80.5
+colts 20.9
+cardinals 3.7
+broncos 73.4
+packers 51.4
+texans 78.1
+chiefs 91.3
+vikings 44
+saints 34.5
+patriots 72.8
+giants 75.6
+rams 52.7
+ravens 54.8
+commanders 42.8
 # finals (add lines like  packers 24, rams 17  here)
 `;
 
