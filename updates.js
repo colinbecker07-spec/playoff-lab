@@ -191,6 +191,7 @@ chargers 22, dolphins 20
 panthers 16, steelers 6
 browns 20, ravens 23
 titans 10, raiders 16
+49ers 9, chiefs 20
 
 # ---------- Week 17 ----------
 WEEK 17
