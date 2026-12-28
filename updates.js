@@ -190,6 +190,7 @@ cardinals 16, saints 41
 chargers 22, dolphins 20
 panthers 16, steelers 6
 browns 20, ravens 23
+titans 10, raiders 16
 
 # ---------- Week 17 ----------
 WEEK 17
