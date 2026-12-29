@@ -192,6 +192,8 @@ panthers 16, steelers 6
 browns 20, ravens 23
 titans 10, raiders 16
 49ers 9, chiefs 20
+jaguars 30, cowboys 24
+giants 10, lions 17
 
 # ---------- Week 17 ----------
 WEEK 17
