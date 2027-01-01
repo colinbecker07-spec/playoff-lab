@@ -214,6 +214,7 @@ bears 57.2
 49ers 95.9
 packers 58.2
 # finals (add lines like  packers 24, rams 17  here)
+ravens 30, bengals 37
 
 # ---------- Week 18 ----------
 WEEK 18
